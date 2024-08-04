@@ -69,7 +69,11 @@ Endpoint path: `/pyacct/v1/account/`
 
 Content type: `application/json`
 
-Authorization: Pass the `access_token` returned from the Create Session endpoint as the header `token`: `-H 'token: xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx`
+Authorization: Pass the `access_token` returned from the [Create Session](https://github.com/mwhicks-dev/pyacct/wiki/PyAcct-API-v1#create-session) endpoint as the header `token`:
+
+```bash
+-H 'token: xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx'
+```
 
 Input data: `null`
 
@@ -94,7 +98,11 @@ Endpoint path: `/pyacct/v1/account/username`
 
 Content type: `application/json`
 
-Authorization: Pass the `access_token` returned from the Create Session endpoint as the header `token`: `-H 'token: xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx`
+Authorization: Pass the `access_token` returned from the [Create Session](https://github.com/mwhicks-dev/pyacct/wiki/PyAcct-API-v1#create-session) endpoint as the header `token`:
+
+```bash
+-H 'token: xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx'
+```
 
 Input data:
 
@@ -118,7 +126,11 @@ Endpoint path: `/pyacct/v1/account/password`
 
 Content type: `application/json`
 
-Authorization: Pass the `access_token` returned from the Create Session endpoint as the header `token`: `-H 'token: xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx`
+Authorization: Pass the `access_token` returned from the [Create Session](https://github.com/mwhicks-dev/pyacct/wiki/PyAcct-API-v1#create-session) endpoint as the header `token`:
+
+```bash
+-H 'token: xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx'
+```
 
 Input data:
 
@@ -143,7 +155,11 @@ Endpoint path: `/pyacct/v1/account/`
 
 Content type: `application/json`
 
-Authorization: Pass the `access_token` returned from the Create Session endpoint as the header `token`: `-H 'token: xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx`
+Authorization: Pass the `access_token` returned from the [Create Session](https://github.com/mwhicks-dev/pyacct/wiki/PyAcct-API-v1#create-session) endpoint as the header `token`:
+
+```bash
+-H 'token: xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx'
+```
 
 Input data: `null`
 
