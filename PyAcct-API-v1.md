@@ -10,7 +10,7 @@ This is the "login" endpoint. With a passed username and password, PyAcct will c
 
 HTTP method: `POST`
 
-Endpoint path: `/pyacct/v1/session/`
+Endpoint path: `/pyacct/1/session/`
 
 Content type: `application/json`
 
@@ -40,7 +40,7 @@ This endpoint is used to create a new account. By passing a username and a passw
 
 HTTP method: `POST`
 
-Endpoint path: `/pyacct/v1/account/`
+Endpoint path: `/pyacct/1/account/`
 
 Content type: `application/json`
 
@@ -65,7 +65,7 @@ Given a session token, this endpoint allows for the retrieval of the account ID 
 
 HTTP method: `GET`
 
-Endpoint path: `/pyacct/v1/account/`
+Endpoint path: `/pyacct/1/account/`
 
 Content type: `application/json`
 
@@ -94,7 +94,7 @@ Given a session token, this endpoint allows for an account to update their usern
 
 HTTP method: `PUT`
 
-Endpoint path: `/pyacct/v1/account/username`
+Endpoint path: `/pyacct/1/account/username`
 
 Content type: `application/json`
 
@@ -122,7 +122,7 @@ Given a session token, this endpoint allows for an account to update their passw
 
 HTTP method: `PUT`
 
-Endpoint path: `/pyacct/v1/account/password`
+Endpoint path: `/pyacct/1/account/password`
 
 Content type: `application/json`
 
@@ -151,7 +151,7 @@ Given a session token, this endpoint deletes the account tied to the token, as w
 
 HTTP method: `DELETE`
 
-Endpoint path: `/pyacct/v1/account/`
+Endpoint path: `/pyacct/1/account/`
 
 Content type: `application/json`
 
