@@ -40,7 +40,7 @@ This endpoint is used to create a new account. By passing a username and a passw
 
 HTTP method: `POST`
 
-Endpoint path: `/pyacct/1/account/`
+Endpoint path: `/pyacct/2/account/`
 
 Content type: `application/json`
 
@@ -130,7 +130,7 @@ Reads a specific attribute from a specific account by ID. This will return a 401
 
 HTTP method: `GET`
 
-Endpoint path: `/pyacct/1/account/{account_id}/attribute/{attribute}`
+Endpoint path: `/pyacct/2/account/{account_id}/attribute/{attribute}`
 
 Content type: `application/json`
 
@@ -146,8 +146,8 @@ Output data:
 
 ```json
 {
-  "key" : "key1", 
-  "value" : "value1"
+  "key" : "some_key", 
+  "value" : "some_value"
 }
 ```
 
@@ -203,6 +203,35 @@ Input data:
 {
   "password": "new_account_password",
   "password_confirmation": "new_account_password"
+}
+```
+
+Output data: `null`
+
+## Update Attribute
+
+Update one's own attribute. This can only be used to update someone's own attributes, and this should be validated by the UI.
+
+### Details
+
+HTTP method: `PUT`
+
+Endpoint path: `/pyacct/2/account/{account_id}/attribute/{attribute}
+
+Content type: `application/json`
+
+Authorization: Pass the `access_token` returned from the [Create Session](https://github.com/mwhicks-dev/pyacct/wiki/PyAcct-API-v1#create-session) endpoint as the header `token`:
+
+```bash
+-H 'token: xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx'
+```
+
+Input data:
+
+```json
+{
+  "key" : "some_key",
+  "value" : "some_value"
 }
 ```
 
