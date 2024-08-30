@@ -1,6 +1,4 @@
-# PyAcct API v1
-
-Welcome to the API documentation! On this page, we will detail the REST API used to access the PyAcct v1 release.
+Welcome to the API documentation! On this page, we will detail the REST API used to access the PyAcct v2 release.
 
 ## Create Session
 
@@ -10,7 +8,7 @@ This is the "login" endpoint. With a passed username and password, PyAcct will c
 
 HTTP method: `POST`
 
-Endpoint path: `/pyacct/1/session/`
+Endpoint path: `/pyacct/2/session/`
 
 Content type: `application/json`
 
@@ -70,11 +68,11 @@ Given a session token, this endpoint allows for the retrieval of the account ID 
 
 HTTP method: `GET`
 
-Endpoint path: `/pyacct/1/account/`
+Endpoint path: `/pyacct/2/account/`
 
 Content type: `application/json`
 
-Authorization: Pass the `access_token` returned from the [Create Session](https://github.com/mwhicks-dev/pyacct/wiki/PyAcct-API-v1#create-session) endpoint as the header `token`:
+Authorization: Pass the `access_token` returned from the [Create Session](https://github.com/mwhicks-dev/pyacct/wiki/PyAcct-API-v2#create-session) endpoint as the header `token`:
 
 ```bash
 -H 'token: xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx'
@@ -99,11 +97,11 @@ Given a session token, this endpoint allows for the retrieval of the account ID 
 
 HTTP method: `GET`
 
-Endpoint path: `/pyacct/1/account/{username}`
+Endpoint path: `/pyacct/2/account/{username}`
 
 Content type: `application/json`
 
-Authorization: Pass the `access_token` returned from the [Create Session](https://github.com/mwhicks-dev/pyacct/wiki/PyAcct-API-v1#create-session) endpoint as the header `token`:
+Authorization: Pass the `access_token` returned from the [Create Session](https://github.com/mwhicks-dev/pyacct/wiki/PyAcct-API-v2#create-session) endpoint as the header `token`:
 
 ```bash
 -H 'token: xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx'
@@ -134,7 +132,7 @@ Endpoint: `/pyacct/2/account/attribute/{key}/{value}`
 
 Content type: `application/json`
 
-Authorization: Pass the `access_token` returned from the [Create Session](https://github.com/mwhicks-dev/pyacct/wiki/PyAcct-API-v1#create-session) endpoint as the header `token`:
+Authorization: Pass the `access_token` returned from the [Create Session](https://github.com/mwhicks-dev/pyacct/wiki/PyAcct-API-v2#create-session) endpoint as the header `token`:
 
 ```bash
 -H 'token: xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx'
@@ -163,7 +161,7 @@ Endpoint path: `/pyacct/2/account/{account_id}/attribute/{attribute}`
 
 Content type: `application/json`
 
-Authorization: Pass the `access_token` returned from the [Create Session](https://github.com/mwhicks-dev/pyacct/wiki/PyAcct-API-v1#create-session) endpoint as the header `token`:
+Authorization: Pass the `access_token` returned from the [Create Session](https://github.com/mwhicks-dev/pyacct/wiki/PyAcct-API-v2#create-session) endpoint as the header `token`:
 
 ```bash
 -H 'token: xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx'
@@ -188,11 +186,11 @@ Given a session token, this endpoint allows for an account to update their usern
 
 HTTP method: `PUT`
 
-Endpoint path: `/pyacct/1/account/username`
+Endpoint path: `/pyacct/2/account/username`
 
 Content type: `application/json`
 
-Authorization: Pass the `access_token` returned from the [Create Session](https://github.com/mwhicks-dev/pyacct/wiki/PyAcct-API-v1#create-session) endpoint as the header `token`:
+Authorization: Pass the `access_token` returned from the [Create Session](https://github.com/mwhicks-dev/pyacct/wiki/PyAcct-API-v2#create-session) endpoint as the header `token`:
 
 ```bash
 -H 'token: xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx'
@@ -216,11 +214,11 @@ Given a session token, this endpoint allows for an account to update their passw
 
 HTTP method: `PUT`
 
-Endpoint path: `/pyacct/1/account/password`
+Endpoint path: `/pyacct/2/account/password`
 
 Content type: `application/json`
 
-Authorization: Pass the `access_token` returned from the [Create Session](https://github.com/mwhicks-dev/pyacct/wiki/PyAcct-API-v1#create-session) endpoint as the header `token`:
+Authorization: Pass the `access_token` returned from the [Create Session](https://github.com/mwhicks-dev/pyacct/wiki/PyAcct-API-v2#create-session) endpoint as the header `token`:
 
 ```bash
 -H 'token: xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx'
@@ -249,7 +247,7 @@ Endpoint path: `/pyacct/2/account/{account_id}/attribute/{attribute}
 
 Content type: `application/json`
 
-Authorization: Pass the `access_token` returned from the [Create Session](https://github.com/mwhicks-dev/pyacct/wiki/PyAcct-API-v1#create-session) endpoint as the header `token`:
+Authorization: Pass the `access_token` returned from the [Create Session](https://github.com/mwhicks-dev/pyacct/wiki/PyAcct-API-v2#create-session) endpoint as the header `token`:
 
 ```bash
 -H 'token: xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx'
@@ -274,11 +272,11 @@ Given a session token, this endpoint deletes the account tied to the token, as w
 
 HTTP method: `DELETE`
 
-Endpoint path: `/pyacct/1/account/`
+Endpoint path: `/pyacct/2/account/`
 
 Content type: `application/json`
 
-Authorization: Pass the `access_token` returned from the [Create Session](https://github.com/mwhicks-dev/pyacct/wiki/PyAcct-API-v1#create-session) endpoint as the header `token`:
+Authorization: Pass the `access_token` returned from the [Create Session](https://github.com/mwhicks-dev/pyacct/wiki/PyAcct-API-v2#create-session) endpoint as the header `token`:
 
 ```bash
 -H 'token: xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx'
