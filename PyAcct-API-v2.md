@@ -122,9 +122,38 @@ Output data:
 }
 ```
 
+## Read Account by Unique Attribute
+
+Read a specific account from a specific attribute. This will return a 401 status error if the user is not authenticated or does not have permission to view this attribute (sensitive).
+
+### Details
+
+HTTP method: `GET`
+
+Endpoint: `/pyacct/2/account/attribute/{key}/{value}`
+
+Content type: `application/json`
+
+Authorization: Pass the `access_token` returned from the [Create Session](https://github.com/mwhicks-dev/pyacct/wiki/PyAcct-API-v1#create-session) endpoint as the header `token`:
+
+```bash
+-H 'token: xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx'
+```
+
+Input data: `null`
+
+Output data:
+
+```json
+{
+  "id": -1,
+  "username": "account_username"
+}
+```
+
 ## Read Account Attribute
 
-Reads a specific attribute from a specific account by ID. This will return a 401 status error if the user is not authenticated or does not have permission to view this attribute (sensitive).
+Reads a specific attribute from a specific account by ID. This will return a 401 status error if the user is not authenticated or does not have permission to view this attribute (sensitive). This will return a 403 status error if the attribute specified is not unique. This will return a 404 status error if no such user exists.
 
 ### Details
 
