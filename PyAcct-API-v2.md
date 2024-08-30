@@ -243,7 +243,7 @@ Update one's own attribute. This can only be used to update someone's own attrib
 
 HTTP method: `PUT`
 
-Endpoint path: `/pyacct/2/account/{account_id}/attribute/{attribute}
+Endpoint path: `/pyacct/2/account/attribute`
 
 Content type: `application/json`
 
