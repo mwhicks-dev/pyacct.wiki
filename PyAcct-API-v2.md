@@ -52,6 +52,11 @@ Input data:
   "username" : "account_username",
   "password" : "account_password",
   "password_confirmation" : "account_password",
+  "attributes" : [
+    {"key" : "key1", "value" : "value1"},
+    {"key" : "key2", "value" : "value2"},
+    {"key" : "key3", "value" : "value3"}
+  ]
 }
 ```
 
