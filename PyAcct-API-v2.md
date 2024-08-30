@@ -57,7 +57,7 @@ Input data:
 
 Output data: `null`
 
-## Read Account
+## Read Account by Token
 
 Given a session token, this endpoint allows for the retrieval of the account ID and username. If you are extending this service, you should use the returned ID for your join tables as it does not change if the username is changed, and as such, this allows you to use the same session token for controlled access.
 
@@ -74,6 +74,37 @@ Authorization: Pass the `access_token` returned from the [Create Session](https:
 ```bash
 -H 'token: xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx'
 ```
+
+Input data: `null`
+
+Output data:
+
+```json
+{
+  "id": -1,
+  "username": "account_username"
+}
+```
+
+## Read Account by Username
+
+Given a session token, this endpoint allows for the retrieval of the account ID and username. If you are extending this service, you should use the returned ID for your join tables as it does not change if the username is changed, and as such, this allows you to use the same session token for controlled access.
+
+### Details
+
+HTTP method: `GET`
+
+Endpoint path: `/pyacct/1/account/{username}`
+
+Content type: `application/json`
+
+Authorization: Pass the `access_token` returned from the [Create Session](https://github.com/mwhicks-dev/pyacct/wiki/PyAcct-API-v1#create-session) endpoint as the header `token`:
+
+```bash
+-H 'token: xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx'
+```
+
+This is required to prevent abuse. Accounts are required to be authenticated in order to query other accounts.
 
 Input data: `null`
 
